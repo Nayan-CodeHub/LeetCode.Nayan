@@ -42,3 +42,22 @@ Constraints:
 1 <= nums.length <= 3 * 104
 -104 <= nums[i] <= 104
 nums is sorted in non-decreasing order.
+
+code|python
+class Solution(object):
+    def removeDuplicates(self, nums):
+        n = len(nums)
+        if n <= 2:
+            return n
+
+        j = 2
+        for i in range(2 ,n):
+            if j == 1 or nums[i] != nums[j - 2]:
+                nums[j] = nums[i]
+                j  += 1
+        return j        
+
+
+        
+               
+        
