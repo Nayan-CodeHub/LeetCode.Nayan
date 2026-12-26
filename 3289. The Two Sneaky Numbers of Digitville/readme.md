@@ -61,3 +61,19 @@ class Solution(object):
 
 output |
 
+Accepted
+
+Case 1                                  
+Input
+nums =[7,1,5,4,3,4,6,0,9,5,8,2]
+Output=[4,5]
+Expected=[4,5]
+
+Accepted
+
+Case 2
+Input
+nums =[0,3,2,1,3,2]
+Output=[3,2]
+Expected=[2,3]
+
