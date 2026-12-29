@@ -39,12 +39,12 @@ nums is sorted and rotated between 1 and n times.
 
 code|python
 
-cla ss Solution(object):
+class Solution(object):
     def findMin(self, nums):
-        smallest = nums[0]
+        s mallest = nums[0]
         n = len(nums)
         for i in range(0 ,n):   
             smallest = min(smallest , nums[i])
-        return smallest       
+        return smallest      
         
         
