@@ -58,3 +58,11 @@ another code|python
 isme TLE error aa raha hai
 
 
+class Solution(object):
+    def twoSum(self, numbers, target):
+        n = len(numbers)
+        for i in range(0 ,n -1):
+            for j in range(i + 1 , n):
+                if numbers[i] + numbers[j] == target:
+                    return [i + 1 , j + 1]
+        
