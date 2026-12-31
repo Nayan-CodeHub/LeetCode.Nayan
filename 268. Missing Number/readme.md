@@ -49,3 +49,14 @@ All the numbers of nums are unique.
 
 Follow up: Could you implement a solution using only O(1) extra space complexity and O(n) runtime complexity?
 
+code|python
+
+class Solution(object):
+    def missingNumber(self, nums):
+        n = len(nums)
+        
+        for i in range(0 , n + 1 ):
+            if i not in nums:
+                return i
+
+        
