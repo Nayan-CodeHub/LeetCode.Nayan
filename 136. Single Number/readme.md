@@ -29,3 +29,13 @@ Constraints:
 1 <= nums.length <= 3 * 104
 -3 * 104 <= nums[i] <= 3 * 104
 Each element in the array appears twice except for one element which appears only once.
+
+code|python
+
+class Solution(object):
+    def singleNumber(self, nums):
+        n = len(nums)
+        a = 0
+        for i in range(0 , n):
+            a = a ^ nums[i]
+        return a    
