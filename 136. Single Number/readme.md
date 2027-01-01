@@ -39,3 +39,16 @@ class Solution(object):
         for i in range(0 , n):
             a = a ^ nums[i]
         return a    
+
+code| python 
+# diffrent approch
+
+class Solution(object):
+    def singleNumber(self, nums):
+        n = len(nums)
+        for i in nums:
+            if nums.count(i) == 1:
+                return i
+
+time complexity = o(n2)
+space complexity = 0(1)
