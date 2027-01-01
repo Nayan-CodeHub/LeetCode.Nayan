@@ -33,3 +33,20 @@ Output: 3
 Explanation:
 
 Numbers 1 and 2 appeared twice. 1 XOR 2 == 3.
+
+code | python
+
+class Solution(object):
+    def duplicateNumbersXOR(self, nums):
+        n = len(nums)
+        a = 0
+        b = []
+        for i in nums:
+            if nums.count(i) == 2 and i not in b:
+                a = a ^ i
+                b.append(i)
+
+        return a
+                
+            
+
