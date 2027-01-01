@@ -19,3 +19,17 @@ Constraints:
 1 <= nums.length <= 3 * 104
 -231 <= nums[i] <= 231 - 1
 Each element in nums appears exactly three times except for one element which appears once.
+
+code|python
+
+code| python 
+
+class Solution(object):
+    def singleNumber(self, nums):
+        n = len(nums)
+        for i in nums:
+            if nums.count(i) == 1:
+                return i
+
+time complexity = o(n2)
+space complexity = 0(1)
