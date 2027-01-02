@@ -27,3 +27,12 @@ Each integer in nums will appear twice, only two integers will appear once.
 
 code|python
 
+class Solution(object):
+    def singleNumber(self, nums):
+        n = len(nums)
+        a = []
+        for i in range(0 ,n):
+            if nums.count(nums[i]) == 1:
+                a.append(nums[i])
+        return a    
+        
